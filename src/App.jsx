@@ -3,6 +3,7 @@ import Cart from "./components/Cart"
 import Navbar from "./components/Navbar"
 import ProductsList from "./components/ProductsList"
 import AlbumList from "./components/AlbumList";
+import HarryPotterList from "./components/HarryPoterList";
 
 
 function App() {
@@ -31,7 +32,7 @@ function App() {
           <Cart />
         </section>
         <AlbumList/>
-
+        <HarryPotterList/>
       </main>
       <footer>
       </footer>

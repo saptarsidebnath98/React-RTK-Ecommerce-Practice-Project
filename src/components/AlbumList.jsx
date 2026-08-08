@@ -1,9 +1,18 @@
 import { useEffect, useState } from "react"
+import { useSelector } from "react-redux";
 
 const AlbumList = () => {
     const [albums, setAlbums] = useState([]);
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState(null);
+
+    const isDarkMode = useSelector((state) => state.darkMode.value);
+
+
+    const albumListStyle = {
+        backgroundColor: isDarkMode && "#0d1321",
+        color: isDarkMode && "white"
+    }
 
     const getAlbums = async () => {
 
@@ -36,7 +45,7 @@ const AlbumList = () => {
     if (error) return <p>{error}</p>
 
     return (
-        <section className="albums-container">
+        <section className="albums-container" style={albumListStyle}>
             {loading && <p>Loading....</p>}
             {albums.map((album) => {
 
