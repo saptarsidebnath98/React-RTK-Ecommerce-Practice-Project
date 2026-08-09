@@ -80,12 +80,12 @@ body{
 
 .albums-container{
     padding: 30px;
-    background-color: grey;
+    background-color: whitesmoke;
 }
 
 .characters-container{
     padding: 30px;
-    background-color: grey;
+    background-color: whitesmoke;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
